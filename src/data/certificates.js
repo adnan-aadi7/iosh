@@ -2,7 +2,7 @@ export const CERTIFICATES = [
   {
     certificateNumber: '58430099',
     fullName: 'Adnan Haider',
-    courseName: 'International Level 3 Award in Fire Safety',
+    courseName: 'International Level 2 Award in Fire Safety',
     date: '31-07-2019',
     atp: 'HSE Academy Pvt Ltd.',
   },
